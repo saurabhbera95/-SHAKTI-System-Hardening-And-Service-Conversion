@@ -63,15 +63,20 @@ Each record contains:
 
 ## Validation Logic
 
-ALLOW → Valid data/
-FLAG → Supply < Demand (deficit condition)/
+ALLOW → Valid data
+
+FLAG → Supply < Demand (deficit condition) 
+
 REJECT → Invalid / extreme data
 
 ## Signal Intelligence
 
-Grid state (DEFICIT / SURPLUS / BALANCED)/
-Efficiency band (LOW / MEDIUM / HIGH)/
-Renewable band (LOW / MEDIUM / HIGH)/
+Grid state (DEFICIT / SURPLUS / BALANCED)
+
+Efficiency band (LOW / MEDIUM / HIGH)
+
+Renewable band (LOW / MEDIUM / HIGH)
+
 Demand spike detection (time-series)
 
 ## Use Cases
